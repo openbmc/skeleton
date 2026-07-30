@@ -32,9 +32,13 @@
 # data within them will be kept sorted.
 
 owners:
+- geissonator@yahoo.com
 
 reviewers:
 
 matchers:
 
 openbmc:
+- name: Andrew Geissler
+  email: geissonator@yahoo.com
+  discord: geissonator
