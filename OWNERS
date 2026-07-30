@@ -32,13 +32,9 @@
 # data within them will be kept sorted.
 
 owners:
-- joel@jms.id.au
 
 reviewers:
 
 matchers:
 
 openbmc:
-- name: Joel Stanley
-  email: joel@jms.id.au
-  discord: joel
